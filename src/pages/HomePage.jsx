@@ -16,18 +16,23 @@ function HomePage() {
 		<>
 			<TechMarquee />
 			<Hero />
-
 			<AboutMe />
 
-			{/* UPDATED: The Projects Section */}
-			<section className="home-projects-section">
+			{/* Featured Projects Section */}
+			<section
+				className="home-projects-section"
+				aria-labelledby="featured-projects-heading"
+			>
 				<div className="home-projects-header">
-					<div>
-						<span className="eyebrow">View My work</span>
-						<h2 className="section-title">Featured Projects</h2>
+					<div className="home-projects-heading-group">
+						<span className="home-projects-eyebrow">Selected Work</span>
+						<h2 id="featured-projects-heading" className="home-projects-title">
+							Featured Projects
+						</h2>
 					</div>
+
 					<Link className="view-all-link" to="/projects">
-						View all projects{' '}
+						<span>View all projects</span>
 						<span className="material-icons-sharp">arrow_forward</span>
 					</Link>
 				</div>
@@ -42,6 +47,7 @@ function HomePage() {
 					Hire Me <span aria-hidden="true">↗</span>
 				</Link>
 			</section>
+
 			<Process />
 			<Testimonials />
 			<SocialMedia />

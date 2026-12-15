@@ -2,19 +2,24 @@
    1. VARIABLES & RESET
    ========================================= */
 :root {
-	/* Your index.css variables (with premium fallbacks) */
 	--paper: #faf9f6;
 	--ink: #111827;
+	--ink-light: #4b5563;
+	--ink-muted: #6b7280;
 	--font-body: 'DM Sans', sans-serif;
 	--font-heading: 'DM Serif Display', serif;
 
-	/* New UI Colors */
-	--ink-light: #4b5563;
-	--border-color: #e5e7eb;
-	--accent-color: #b56c50; /* A warm terracotta/copper to match the "made for people" text */
-	--nav-bg: rgba(255, 255, 255, 0.85);
-	--btn-dark: #1f2937;
-	--btn-dark-hover: #111827;
+	--surface: #ffffff;
+	--border-color: rgba(17, 24, 39, 0.08);
+	--border-strong: rgba(17, 24, 39, 0.14);
+	--accent-color: #b56c50;
+	--accent-soft: rgba(181, 108, 80, 0.12);
+	--nav-bg: rgba(255, 255, 255, 0.88);
+	--btn-dark: #111827;
+	--btn-dark-hover: #1f2937;
+	--shadow-sm: 0 2px 8px rgba(17, 24, 39, 0.04);
+	--shadow-md: 0 10px 30px -5px rgba(17, 24, 39, 0.08);
+	--shadow-lg: 0 20px 40px -10px rgba(17, 24, 39, 0.14);
 }
 
 * {
@@ -29,24 +34,33 @@ html {
 }
 
 body {
-	background-color: #f9f8f5;
-	background-image: url('/images/hero-background.webp');
-	background-position: center center;
-	background-repeat: no-repeat;
-	background-size: cover;
-	background-attachment: fixed;
+	font-family: var(--font-body);
+	color: var(--ink);
+	background-color: var(--paper);
+	/* Modern architectural dot grid + subtle warm editorial glow (zero image weight, smooth mobile scroll) */
+	background-image:
+		radial-gradient(
+			ellipse 80% 50% at 50% -10%,
+			rgba(181, 108, 80, 0.1),
+			transparent
+		),
+		radial-gradient(
+			circle at 85% 30%,
+			rgba(217, 179, 140, 0.08),
+			transparent 45%
+		),
+		radial-gradient(rgba(17, 24, 39, 0.065) 1px, transparent 1px);
+	background-size:
+		100% 100%,
+		100% 100%,
+		24px 24px;
+	background-position:
+		0 0,
+		0 0,
+		-12px -12px;
+	-webkit-font-smoothing: antialiased;
 }
-/* body {
-	margin: 0;
-	min-height: 100vh;
 
-	background-color: #fdf9f2;
-	background-image: url('/images/hero-background.webp');
-	background-position: center center;
-	background-repeat: no-repeat;
-	background-size: cover;
-	background-attachment: fixed;
-} */
 button,
 a {
 	font: inherit;
@@ -61,11 +75,18 @@ a {
 	display: flex;
 	flex-direction: column;
 	min-height: 100vh;
-	overflow-x: hidden;
+	overflow-x: clip; /* Better than hidden: keeps position: sticky working reliably */
 }
 
 .main-content {
 	flex: 1;
+	padding-top: 96px; /* Prevents subpage headers (/hire, /about, /support) from sliding under navbar */
+}
+
+@media (max-width: 860px) {
+	.main-content {
+		padding-top: 84px;
+	}
 }
 
 /* Material Icons alignment */
@@ -73,7 +94,7 @@ a {
 	font-family: 'Material Icons Sharp';
 	font-weight: normal;
 	font-style: normal;
-	font-size: 20px;
+	font-size: 19px;
 	line-height: 1;
 	letter-spacing: normal;
 	text-transform: none;

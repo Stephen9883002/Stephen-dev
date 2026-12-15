@@ -7,30 +7,30 @@ export const projects = [
 		id: 1,
 		title: 'Kwik Fashion',
 		description:
-			'A modern fashion e-commerce platform with a seamless shopping experience, responsive design, and clean UI.',
-		tech: ['React', 'PostgreSQL', 'Node.js', 'Express'],
+			'A full-stack fashion e-commerce platform engineered for fast browsing, cart persistence, and a responsive checkout flow.',
+		tech: ['React', 'Node.js', 'Express', 'PostgreSQL'],
 		link: 'https://kwik-fashiondev.vercel.app',
 		image: fashionAppImg,
-		inDevelopment: false, // This one is live
+		inDevelopment: false,
 	},
 	{
 		id: 2,
-		title: 'Kwikcv Resume Builder',
+		title: 'KwikCV Resume Builder',
 		description:
-			'A fast, ATS-friendly resume builder that creates professional resumes in 60 seconds.Features live preview, multiple templates, and one-click export. Built to help students and job seekers land interviews faster.',
+			'An ATS-friendly resume builder that generates clean, recruiter-ready CVs in 60 seconds with real-time preview, multiple templates, and one-click export.',
 		tech: ['React', 'Node.js', 'JavaScript'],
 		link: '#',
 		image: kwickCvApp,
-		inDevelopment: true, // This one is not live
+		inDevelopment: true,
 	},
 	{
 		id: 3,
-		title: 'Car Dealership',
+		title: 'Car Dealership Platform',
 		description:
-			'A modern car dealership platform to browse, filter, and book cars online. with inventory management, test-drive booking, and admin dashboard.',
-		tech: ['Html', 'Css', 'JavaScript'],
+			'An interactive vehicle marketplace with multi-criteria inventory filtering, test-drive scheduling, and an administrative management dashboard.',
+		tech: ['HTML', 'CSS', 'JavaScript'],
 		link: '#',
 		image: carDealership,
-		inDevelopment: true, // This one is not live
+		inDevelopment: true,
 	},
 ];

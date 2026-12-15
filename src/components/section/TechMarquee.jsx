@@ -15,12 +15,24 @@ const techStack = [
 
 function TechMarquee() {
 	return (
-		<section className="tech-marquee-section">
+		<section className="tech-marquee-section" aria-label="Technical stack">
 			<div className="tech-marquee-container">
 				<div className="marquee-track">
-					{/* We duplicate the array to make the infinite scroll seamless */}
-					{[...techStack, ...techStack].map((tech, index) => (
-						<div className="tech-card" key={index}>
+					{techStack.map((tech, index) => (
+						<div className="tech-card" key={`primary-${index}`}>
+							<span className="material-icons-sharp tech-icon">
+								{tech.icon}
+							</span>
+							<span className="tech-name">{tech.name}</span>
+						</div>
+					))}
+					{/* Duplicate set hidden from assistive tech for seamless loop */}
+					{techStack.map((tech, index) => (
+						<div
+							className="tech-card"
+							key={`clone-${index}`}
+							aria-hidden="true"
+						>
 							<span className="material-icons-sharp tech-icon">
 								{tech.icon}
 							</span>
