@@ -48,7 +48,13 @@ function Hero() {
 				<div className="hero-visual">
 					<div className="visual-backdrop" aria-hidden="true"></div>
 					<div className="visual-frame">
-						<img src={heroImage} alt="Stephen" className="portrait-img" />
+						<img
+							src={heroImage}
+							alt="Stephen"
+							className="portrait-img"
+							fetchPriority="high"
+							decoding="async"
+						/>
 					</div>
 					<div className="floating-tag">
 						<span className="status-dot"></span>

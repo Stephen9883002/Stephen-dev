@@ -211,7 +211,7 @@ function HireMe() {
 							</label>
 							<span className="form-sublabel">
 								{' '}
-								🚨 Email is the only option availabel for now, thank you.
+								🚨 Email is the only option available for now, thank you.
 							</span>
 							<div className="prefs-grid">
 								{contactPrefs.map((pref) => (
