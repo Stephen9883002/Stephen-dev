@@ -1,11 +1,11 @@
-import fashionAppImg from '../assets/ankara.JPEG';
+import fashionAppImg from '../assets/fashion app.png';
 import kwickCvApp from '../assets/Kwik-cv.png';
 import carDealership from '../assets/car-dealers.png';
 
 export const projects = [
 	{
 		id: 1,
-		title: 'Ankara Fashion',
+		title: 'Kwik Fashion',
 		description:
 			'A full-stack fashion e-commerce platform engineered for fast browsing, cart persistence, and a responsive checkout flow.',
 		tech: ['React', 'Node.js', 'Express', 'PostgreSQL'],
