@@ -1,4 +1,4 @@
-import fashionApp from '../assets/ank.png';
+import fashionApp from '../assets/ank.PNG';
 import kwickCvApp from '../assets/Kwik-cv.png';
 import carDealership from '../assets/car-dealers.png';
 
