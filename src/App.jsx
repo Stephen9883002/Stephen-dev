@@ -9,6 +9,8 @@ import ProjectsPage from './pages/ProjectsPage.jsx';
 import HirePage from './pages/HirePage.jsx';
 import SupportPage from './pages/SupportPage.jsx';
 import SupportSuccessPage from './pages/SupportSuccessPage.jsx';
+import { Analytics } from '@vercel/analytics/react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 
 function App() {
 	return (
@@ -29,6 +31,8 @@ function App() {
 				</main>
 				<Footer />
 			</div>
+			<Analytics />
+			<SpeedInsights />
 		</BrowserRouter>
 	);
 }

@@ -23,7 +23,7 @@ const projectTypes = [
 	{
 		id: 'other',
 		label: 'Other',
-		desc: 'Something different',
+		desc: 'Something different or Job offers',
 		icon: 'more_horiz',
 	},
 ];
