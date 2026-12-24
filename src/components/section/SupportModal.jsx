@@ -58,7 +58,9 @@ function SupportModal({ isOpen, onClose, initialAmount = '' }) {
 			const data = await response.json();
 
 			if (!response.ok) {
-				throw new Error(data.error || 'Failed to initialize payment');
+				throw new Error(
+					data.error || 'Failed to initialize payment refresh the page please',
+				);
 			}
 
 			// Redirect the user to the Paystack Checkout page
