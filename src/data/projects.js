@@ -1,4 +1,4 @@
-import fashionAppImg from '../assets/Ank-fashion.png';
+import fashionApp from '../assets/fashion.png';
 import kwickCvApp from '../assets/Kwik-cv.png';
 import carDealership from '../assets/car-dealers.png';
 
@@ -10,7 +10,7 @@ export const projects = [
 			'A full-stack fashion e-commerce platform engineered for fast browsing, cart persistence, and a responsive checkout flow.',
 		tech: ['React', 'Node.js', 'Express', 'PostgreSQL'],
 		link: 'https://kwik-fashiondev.vercel.app',
-		image: fashionAppImg,
+		image: fashionApp,
 		inDevelopment: false,
 	},
 	{
